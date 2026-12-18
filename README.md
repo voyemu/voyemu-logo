@@ -2,6 +2,10 @@
 
 [Русский](README.ru.md)
 
+![Voyemu](voyemu-social-preview.png)
+
+The GitHub social preview is available as a [1280×640 PNG](voyemu-social-preview.png) and as a [vector layout](voyemu-social-preview.svg).
+
 SVG logo artwork, PNG exports, grid variants, and the existing SVGO configuration for Voyemu.
 
 The black and white transparent variants include the complete logo, figure, lettering, and circular versions. Files ending in `_grid.svg` retain their construction grid. `voyemu-logo-white-black-1920-720` is the multimedia startup export.
